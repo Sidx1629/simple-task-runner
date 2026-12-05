@@ -1,0 +1,19 @@
+
+[project]
+name = "python-task-runner"
+version = "0.1.0"
+description = "A simple Python task execution and scheduling runner"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+pythonpath = ["."]
+addopts = "-v"
